@@ -1,0 +1,107 @@
+.hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+       url('/img/hero-bg.jpg') no-repeat center center/cover;
+    }
+    .hero h1 {
+      font-size: 70px;
+    }
+    .hero p {
+      font-size: 30px;
+    }
+    .card .icon i{
+        font-size:35px;
+        color:black;
+        transition: 0.3s;
+    }
+    .card .icon{
+        transition: 0.3s;
+    }
+    .card .icon:hover{
+        background-color: #0078ff;
+        border: #1e1e1e;
+    } 
+    .card .icon:hover i{
+        color: white;
+    }
+
+     .stats-section {
+      background: url('/img/counters-bg.jpg') no-repeat center center/cover;
+      position: relative;
+      color: #fff;
+      text-align: center;
+      padding: 80px 0;
+    }
+    .stats-section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0; 
+      bottom: 0;
+      background:  rgba(0, 102, 204, 0.85);
+    }
+    
+    .card img{
+      transition: 0.3s;
+    }
+    .card img:hover{
+      transform: scale(1.05);
+    }
+    .caed-link{
+      right: 13px;
+      top: 30px;
+      
+    }
+
+
+    .stats-section2 {
+      background: url('/img/overlay-bg.jpg') no-repeat center center/cover;
+      position: relative;
+      color: #fff;
+      text-align: center;
+      padding: 80px 0;
+    }
+    .stats-section2::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0; 
+      bottom: 0;
+      background: rgba(0, 102, 204, 0.85);
+    }
+
+    .badge{
+      right: 158px;
+    top: 252px;
+    }
+
+     .contact-section {
+      position: relative;
+      background: url('/img/overlay-bg.jpg') no-repeat center center/cover;
+      padding: 80px 0;
+      color: #000000;
+    }
+    .contact-section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 102, 204, 0.85);
+    }
+    .contact-content {
+      position: relative;
+      background: #fff;
+      border-radius: 6px;
+      padding: 40px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+    .btn-primary {
+      border-radius: 25px;
+      padding: 8px 30px;
+    }
+    .btn-primary:hover {
+      background-color: #0056b3;
+    }
